@@ -1,0 +1,3 @@
+[build]
+# llama.cpp only uses AVX/NEON etc. when the Rust side targets the native CPU.
+rustflags = ["-C", "target-cpu=native"]

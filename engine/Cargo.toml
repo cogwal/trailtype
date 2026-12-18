@@ -1,0 +1,27 @@
+[package]
+name = "trailtype-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Trailtype decision engine: core + Hunspell dictionaries + small local LLM scorer. Local only, no networking."
+license = "AGPL-3.0-only"
+publish = false
+
+[dependencies]
+trailtype-core = { path = "../core" }
+spellbook = "0.4.2"
+# Same version as spellbook's own default hasher, for a fixed word order.
+foldhash = { version = "0.2", default-features = false }
+llama-cpp-2 = { version = "0.1.161", default-features = false, features = ["openmp"] }
+# Only for llama.cpp's abort callback, which llama-cpp-2 does not wrap.
+llama-cpp-sys-2 = { version = "0.1.161", default-features = false }
+
+[features]
+default = []
+# Apple GPU (macOS). Off on Linux CI.
+metal = ["llama-cpp-2/metal"]
+# Optional evaluator build. A Windows CPU helper must work without vulkan-1.dll.
+vulkan = ["llama-cpp-2/vulkan"]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

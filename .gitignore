@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+data/
+*.pkl
+.DS_Store
+/target/
+.build/
+platform/macos/spike/dist/
+core/target/
+core/data/
+platform/macos/app/dist/

@@ -1,0 +1,26 @@
+name: proto
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cache corpora and LM
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/data/ud
+            ~/.cache/trailtype_lm_sa.pkl
+          key: ud-v1-${{ hashFiles('scripts/fetch_data.sh', 'proto/trailtype/lm.py') }}
+      - run: scripts/fetch_data.sh
+      - run: pip install -e 'proto[dev]'
+      - name: Rule tests
+        run: cd proto && pytest -q
+      - name: Evaluation
+        run: cd proto && python -m trailtype.evaluate --sentences 300 --seed 11 | tee eval.txt

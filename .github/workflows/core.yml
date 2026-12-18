@@ -1,0 +1,70 @@
+name: core
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - name: Unit tests and clippy
+        working-directory: core
+        run: |
+          cargo clippy --release --all-targets -- -D warnings
+          cargo test --release
+  golden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/data/ud
+            ~/data/dicts
+            ~/.cache/trailtype_lm_sa.pkl
+          key: ud-v1-${{ hashFiles('scripts/fetch_data.sh', 'proto/trailtype/lm.py') }}
+      - run: scripts/fetch_data.sh
+      - run: pip install -e 'proto[dev,dicts]'
+      - name: Export model and golden cases
+        run: cd proto && python -m trailtype.export --model ../core/data/model.ttlm --golden ../core/data/golden.tsv --dicts ~/data/dicts --golden-dicts ../core/data/golden-dicts.tsv
+      - name: Rust matches Python
+        working-directory: core
+        run: cargo test --release --test golden -- --nocapture
+      - name: C ABI smoke test
+        working-directory: core
+        run: cargo build --release && cc tests/c/smoke.c -Iinclude target/release/libtrailtype_core.a -lpthread -ldl -lm -o smoke && ./smoke data/model.ttlm
+      - name: No networking in the core
+        working-directory: core
+        run: |
+          # source: no std::net and no dependencies at all
+          ! grep -rnE 'std::net|TcpStream|UdpSocket' src/
+          test -z "$(cargo metadata --format-version 1 | python3 -c 'import json,sys; print([p for p in json.load(sys.stdin)["packages"] if p["name"]!="trailtype-core"] or "")')"
+          # linked binary: no socket imports after dead-code elimination
+          cc tests/c/smoke.c -Iinclude target/release/libtrailtype_core.a -lpthread -ldl -lm -Wl,--gc-sections -o smoke-gc
+          ! nm -D smoke-gc | grep -E ' U (connect|socket|getaddrinfo|send|recv)$'
+  engine:
+    # The helper: core + Hunspell + llama.cpp. Linux build only checks it compiles cleanly.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - name: Clippy and tests
+        working-directory: engine
+        env:
+          RUSTFLAGS: ""
+        run: |
+          cargo clippy --release --all-targets -- -D warnings
+          cargo test --release

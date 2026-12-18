@@ -1,0 +1,81 @@
+name: Windows preview
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/windows-preview.yml'
+      - 'platform/windows/**'
+      - 'engine/**'
+      - 'core/**'
+permissions:
+  contents: read
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build language data from open corpora
+        run: |
+          scripts/fetch_data.sh "$HOME/data/ud" "$PWD/payload/dicts"
+          python -m pip install ./proto
+          python -m trailtype.export --model payload/model.ttlm
+      - uses: actions/upload-artifact@v4
+        with:
+          name: language-data
+          path: payload
+          retention-days: 1
+
+  engine:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    env:
+      RUSTFLAGS: '-C target-cpu=x86-64-v3'
+      CMAKE_BUILD_PARALLEL_LEVEL: '4'
+      LIBCLANG_PATH: 'C:\Program Files\LLVM\bin'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: engine/target
+          key: win64-v3-${{ hashFiles('engine/Cargo.lock','engine/Cargo.toml','engine/src/**','core/src/**') }}
+      - name: Build CPU helper
+        working-directory: engine
+        run: cargo build --locked --release --bin trailtype-brain
+      - name: Stage helper and app-local VC runtime
+        run: |
+          mkdir payload
+          Copy-Item engine/target/release/trailtype-brain.exe payload/
+          $redist = Get-ChildItem 'C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC' -Directory | Where-Object Name -Match '^14\.' | Sort-Object Name -Descending | Select-Object -First 1
+          Copy-Item "$redist\x64\Microsoft.VC*.CRT\*.dll" payload/
+          Copy-Item "$redist\x64\Microsoft.VC*.OpenMP\vcomp140.dll" payload/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-helper
+          path: payload
+          retention-days: 1
+
+  installer:
+    needs: [assets, engine]
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: payload
+          merge-multiple: true
+      - name: Test live logic and helper, build setup and self-test both installed apps
+        run: ./platform/windows/build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Trailtype-Windows-x64
+          path: dist/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7

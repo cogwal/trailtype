@@ -1,0 +1,14 @@
+/windows/*
+!/windows/summary.tsv
+# Local overnight experiments include text, model artefacts and raw command logs.
+/night-eval/
+/night-latency/
+/night-swift/
+/night/*
+!/night/summary.tsv
+!/night/checksums.sha256
+!/night/models/
+!/night/seeded/
+!/night/mixed/
+/night/*/*
+!/night/*/summary.tsv

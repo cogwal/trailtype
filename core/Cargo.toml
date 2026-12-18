@@ -1,0 +1,23 @@
+[package]
+name = "trailtype-core"
+version = "0.1.0"
+edition = "2021"
+description = "Trailtype decoder core: noisy-channel correction, no I/O beyond reading the model file, no networking"
+license = "AGPL-3.0-only"
+publish = false
+
+[lib]
+name = "trailtype_core"
+crate-type = ["rlib", "staticlib", "cdylib"]
+
+[dependencies]
+# Deliberately none: the core must stay small, auditable and network-free.
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[[bin]]
+name = "tt-bench"
+path = "src/bin/bench.rs"

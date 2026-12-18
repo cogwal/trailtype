@@ -1,0 +1,88 @@
+run	mode	replay	errors	clean	precision_pct	recall_pct	false_per_1k	right	wrong	false	fixes	restored	secs	median_ms	p95_ms	flush_median_ms	flush_p95_ms	peak_rss_mib	budget_ms	timeouts	dropped	files
+adaptive-all	full	simulation	401	2403	98.6	64.1	0.42	212	2	1	223	55/144	41.5	76.44	265.7			2346				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+adaptive-budget	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.1	66.02	175.23	0.07	141.55	2280	110	3	0	eval/fast-typing.tsv eval/live-2026-12-15.tsv
+adaptive-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	5.3	130.34	223.05	0.02	62.87	2290				eval/holdout-clean.tsv
+adaptive-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.1	65.86	176.75	0.07	142.1	2281				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+adaptive-single	full	protocol	450	6766	98.6	78.4	0.15	353	4	1	358	353/450	57.9	78.04	253.38	0.01	84.27	2312				bench/night/single.tsv
+adaptive-synth	full	protocol	345	1980	98.4	65.8	0.51	187	2	1	196	45/122	33.3	73.97	243.54	0.04	147.3	2330				eval/fast-synth.tsv
+adaptive-typos	full	protocol	67	343	97.7	73.1	0.00	43	1	0	44	43/60	5.9	71.11	202.41	0.04	117.68	2298				eval/holdout-typos.tsv
+adaptive-ud	full	protocol	0	30047	0.0	NA	0.47	0	0	14	14	0/0	80.7	151.31	339.0	0.01	0.09	2337				bench/night/clean-ud.tsv
+base-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	5.6	121.67	232.34	0.02	61.57	2291				eval/holdout-clean.tsv
+base-real	full	protocol	56	423	95.7	46.4	0.00	22	1	0	24	6/22	5.1	65.2	191.16	0.07	143.28	2261				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+base-single	full	protocol	450	6766	98.6	79.6	0.30	358	3	2	363	357/450	60.5	76.83	285.69	0.01	86.83	2312				bench/night/single.tsv
+base-typos	full	protocol	67	343	97.7	71.6	0.00	42	1	0	43	42/60	6.1	73.63	235.47	0.04	119.0	2298				eval/holdout-typos.tsv
+baseline	full	simulation	401	2403	96.8	64.8	0.83	215	5	2			122.0	243.25	783.41			2211				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+final-all	full	simulation	401	2403	98.6	64.1	0.42	212	2	1	223	55/144	42.7	77.77	292.47			2331				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+final-budget	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.2	65.77	183.48	0.07	142.71	2279	110	3	0	eval/fast-typing.tsv eval/live-2026-12-15.tsv
+final-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	5.6	130.13	211.19	0.02	62.52	2291				eval/holdout-clean.tsv
+final-mixed	full	protocol	401	2403	98.6	63.8	0.42	211	2	1	222	54/144	40.3	73.62	278.41	0.04	155.96	2330				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+final-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.2	67.24	185.54	0.08	144.77	2147				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+final-single	full	protocol	450	6766	98.6	78.9	0.15	355	4	1	360	355/450	60.5	78.27	286.66	0.01	87.51	2311				bench/night/single.tsv
+final-typos	full	protocol	67	343	97.7	73.1	0.00	43	1	0	44	43/60	6.1	70.17	231.09	0.04	115.03	2297				eval/holdout-typos.tsv
+final-ud	full	protocol	0	30047	0.0	NA	0.47	0	0	14	14	0/0	87.8	157.84	384.79	0.01	0.09	2338				bench/night/clean-ud.tsv
+focus-all	full	simulation	401	2403	96.7	59.1	0.42	202	6	1	217	49/144	60.5	109.35	497.96			2128				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+focus-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	5.7	85.8	267.55	0.03	77.67	2278				eval/holdout-clean.tsv
+focus-real	full	protocol	56	423	100.0	50.0	0.00	23	0	0	25	9/22	5.4	73.69	245.94	0.12	171.35	2191				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+focus-typos	full	protocol	67	343	97.7	73.1	0.00	43	1	0	44	43/60	8.5	102.81	405.3	0.09	118.02	2299				eval/holdout-typos.tsv
+isolated-new-all	full	simulation	401	2403	98.6	64.1	0.42	212	2	1	223	55/144	47.0	77.77	332.19			2331				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+isolated-new-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.7	65.84	218.5	0.07	141.59	2281				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+isolated-old-all	full	simulation	401	2403	96.8	64.8	0.83	215	5	2	230	56/144	82.5	169.63	506.82			2390				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+isolated-old-real	full	protocol	56	423	88.9	51.8	2.36	24	2	1	29	9/22	12.9	191.32	409.62	0.08	316.83	2335				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+native-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.3	64.99	218.91	0.07	135.78	2283				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+native-synth	full	protocol	345	1980	97.4	64.9	0.51	185	4	1	196	43/122	33.3	66.13	296.7	0.04	74.55	2327				eval/fast-synth.tsv
+phi-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	9.3	166.76	370.26	0.02	112.55	2996				eval/holdout-clean.tsv
+phi-real	full	protocol	56	423	100.0	44.6	0.00	21	0	0	22	8/22	9.1	122.68	344.52	0.09	260.08	2867				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+phi-single	full	protocol	450	6766	97.8	80.2	0.59	361	4	4	369	359/450	98.0	130.96	481.92	0.01	141.09	3018				bench/night/single.tsv
+phi-typos	full	protocol	67	343	97.8	74.6	0.00	44	1	0	45	44/60	8.5	122.85	313.77	0.05	150.76	2985				eval/holdout-typos.tsv
+quick-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.6	65.15	218.83	0.07	134.29	2281				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+quick-synth	full	protocol	345	1980	97.9	65.5	0.51	186	3	1	196	44/122	34.9	68.56	311.01	0.04	74.35	2328				eval/fast-synth.tsv
+ref-clean	full	protocol	0	1025	0.0	NA	0.98	0	0	1	1	0/0	23.7	397.22	688.62	0.03	136.01	2351				eval/holdout-clean.tsv
+ref-real	full	protocol	56	423	88.9	51.8	2.36	24	2	1	29	9/22	17.0	213.29	563.42	0.1	409.06	2356				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+ref-typos	full	protocol	67	343	95.6	73.1	0.00	43	2	0	45	43/60	14.2	156.91	481.31	0.08	168.34	2353				eval/holdout-typos.tsv
+release-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	6.5	161.92	253.52	0.02	61.99	2293				eval/holdout-clean.tsv
+release-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.6	66.29	216.59	0.08	140.9	2281				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+release-single	full	protocol	450	6766	98.1	78.7	0.15	354	6	1	361	354/450	66.3	79.04	314.42	0.01	87.47	2322				bench/night/single.tsv
+release-synth	full	protocol	345	1980	98.4	65.8	0.51	187	2	1	196	45/122	36.4	73.38	309.04	0.04	146.46	2331				eval/fast-synth.tsv
+release-typos	full	protocol	67	343	97.7	73.1	0.00	43	1	0	44	43/60	6.6	71.89	310.77	0.04	116.08	2299				eval/holdout-typos.tsv
+shared-suggest	suggest	simulation	401	2403	96.1	58.1	0.83	196	6	2	210	46/144	36.9	100.27	175.72			2183				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+signed-all	full	simulation	401	2403	98.6	64.1	0.42	212	2	1	223	55/144	42.5	77.69	291.7			2328				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+signed-mixed	full	protocol	401	2403	98.6	63.8	0.42	211	2	1	222	54/144	38.8	69.64	274.01	0.04	144.9	2329				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+signed-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.1	66.09	181.87	0.07	139.67	2282				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+small-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	3.6	88.18	161.85	0.02	29.8	1159				eval/holdout-clean.tsv
+small-real	full	protocol	56	423	100.0	46.4	0.00	21	0	0	23	9/22	3.6	34.88	146.72	0.06	102.43	1131				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+small-single	full	protocol	450	6766	98.2	72.7	0.44	327	3	3	333	325/450	44.6	41.7	244.3	0.01	45.0	1170				bench/night/single.tsv
+small-synth	full	protocol	345	1980	98.3	62.3	0.51	176	2	1	183	44/122	26.3	39.67	267.52	0.05	117.91	1203				eval/fast-synth.tsv
+small-typos	full	protocol	67	343	97.4	61.2	0.00	37	1	0	38	36/60	5.0	72.08	229.19	0.07	98.1	1173				eval/holdout-typos.tsv
+smol-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	7.2	158.27	289.53	0.02	92.82	2326				eval/holdout-clean.tsv
+smol-real	full	protocol	56	423	100.0	44.6	0.00	21	0	0	22	6/22	6.7	100.68	252.85	0.08	211.31	2274				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+smol-single	full	protocol	450	6766	98.0	77.3	0.30	348	5	2	355	347/450	84.4	117.41	361.82	0.01	144.0	2345				bench/night/single.tsv
+smol-typos	full	protocol	67	343	97.7	71.6	0.00	42	1	0	43	42/60	8.0	108.2	299.32	0.07	135.63	2334				eval/holdout-typos.tsv
+steps-2	full	protocol	401	2403	98.6	62.6	0.42	210	2	1	219	53/144	34.8	73.11	198.75	0.06	144.77	2293				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+steps-3	full	protocol	401	2403	98.6	63.1	0.42	210	2	1	220	54/144	35.4	70.84	214.38	0.04	146.27	2331				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v2-all	full	simulation	401	2403	98.6	61.6	0.42	209	2	1	218	52/144	57.4	111.47	388.15			2260				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v2-clean-ud	full	protocol	0	30047	0.0	NA	0.53	0	0	16	16	0/0	106.3	225.83	394.66	0.01	0.1	2345				bench/night/clean-ud.tsv
+v2-gemma	full	protocol	56	423	92.9	55.4	0.00	26	2	0	29	9/22	4.1	49.47	171.45	0.08	148.86	1515				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v2-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	9.5	119.78	397.35	0.1	311.81	2242				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v3-all	full	simulation	401	2403	98.2	63.8	0.42	213	3	1	225	55/144	52.8	96.39	374.19			2343				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v3-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	7.3	173.76	273.64	0.02	67.01	2287				eval/holdout-clean.tsv
+v3-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	6.4	71.8	239.12	0.09	192.85	2279				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v3-seed-160	full	protocol	401	2403	98.1	64.6	0.83	212	2	2	224	56/144	52.5	113.63	341.34	0.04	205.66	2375				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v3-seed-40	full	protocol	401	2403	97.7	63.8	0.83	209	3	2	222	55/144	55.7	98.36	371.56	0.06	187.71	2326				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v3-seed-80	full	protocol	401	2403	97.6	63.1	0.83	206	3	2	219	54/144	62.2	122.75	420.87	0.06	207.06	2277				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v3-synth	full	protocol	345	1980	97.9	65.2	0.51	187	3	1	197	45/122	40.5	91.58	357.19	0.06	170.1	2330				eval/fast-synth.tsv
+v3-typos	full	protocol	67	343	97.7	73.1	0.00	43	1	0	44	43/60	7.9	95.64	343.12	0.07	117.28	2294				eval/holdout-typos.tsv
+v5-all	full	simulation	401	2403	98.6	64.1	0.42	212	2	1	223	55/144	49.1	88.68	346.22			2330				eval/fast-synth.tsv eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v5-budget	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	6.0	69.59	224.31	0.08	181.47	2279	110	3	0	eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v5-clean	full	protocol	0	1025	NA	NA	0.00	0	0	0	0	0/0	6.8	162.13	257.13	0.02	63.43	2288				eval/holdout-clean.tsv
+v5-decade	full	protocol	56	423	100.0	50.0	0.00	23	0	0	24	8/22	6.5	83.41	221.37	0.08	181.56	2290				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v5-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	6.1	68.55	223.57	0.08	182.69	2278				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v5-seed	full	protocol	56	423	100.0	44.6	0.00	20	0	0	21	6/22	7.9	103.26	270.17	0.07	198.04	2278				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v5-single	full	protocol	450	6766	98.1	78.7	0.15	354	6	1	361	354/450	70.8	84.97	351.92	0.01	91.7	2322				bench/night/single.tsv
+v5-typos	full	protocol	67	343	97.7	73.1	0.00	43	1	0	44	43/60	7.1	90.81	325.79	0.03	119.53	2296				eval/holdout-typos.tsv
+v5-ud	full	protocol	0	30047	0.0	NA	0.50	0	0	15	15	0/0	102.6	204.81	421.9	0.01	0.09	2332				bench/night/clean-ud.tsv
+v6-real	full	protocol	56	423	100.0	51.8	0.00	24	0	0	26	9/22	5.7	65.9	218.56	0.07	141.91	2283				eval/fast-typing.tsv eval/live-2026-12-15.tsv
+v6-synth	full	protocol	345	1980	98.4	65.8	0.51	187	2	1	196	45/122	37.2	75.28	314.11	0.04	150.8	2344				eval/fast-synth.tsv
+weight-0.75	full	protocol	345	1980	98.2	59.7	0.51	167	2	1	177	36/122	38.1	77.45	321.48	0.04	148.46	2327				eval/fast-synth.tsv
+weight-0.9	full	protocol	345	1980	98.4	64.3	0.51	183	2	1	192	44/122	36.4	73.75	305.94	0.04	152.95	2330				eval/fast-synth.tsv
+weight-1.10	full	protocol	345	1980	97.9	66.1	1.01	188	2	2	198	44/122	36.0	73.14	304.85	0.04	147.62	2329				eval/fast-synth.tsv
+weight-1.25	full	protocol	345	1980	97.4	66.4	1.01	190	3	2	201	46/122	33.7	69.05	288.69	0.04	150.74	2327				eval/fast-synth.tsv

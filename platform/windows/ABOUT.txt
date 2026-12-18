@@ -1,0 +1,26 @@
+Trailtype Preview for Windows x64
+Private test build. Requires Windows 10/11, an x86-64-v3 CPU (AVX2) and .NET Framework 4.8.
+Open Trailtype Preview from Start. Choose Try example or type in the editor.
+Pause after a space, or press Ctrl+Enter to check the last word.
+Ctrl+Shift+Z undoes a correction and blocks it for this session.
+Text stays in the editor and its local helper. Copy text uses the Windows clipboard.
+The preview editor has no autosave or keyboard hook.
+
+Trailtype Live (experimental) is a separate Start menu entry. Starting it
+enables system-wide correction in supported fields on US-International.
+Double-tap Right Alt to undo. Ctrl+Shift+F11 toggles correction.
+Ctrl+Shift+F10 exits Live. Neither app starts at login.
+Use TrailtypeLive.exe --shadow first. See docs/WINDOWS.md for testing.
+Uninstall from Settings > Apps.
+
+Licence
+Copyright (C) 2026 Sander Walstock. Trailtype is licensed under the GNU Affero
+General Public License v3 (LICENSE.txt). Source: https://github.com/cogwal/trailtype
+
+Model and data sources (full credits and licences: THIRD_PARTY_NOTICES.md, licenses\)
+Qwen3 1.7B Q8_0 (Apache 2.0) https://huggingface.co/Qwen/Qwen3-1.7B-GGUF
+llama.cpp (MIT), llama-cpp-2 (MIT/Apache 2.0), Spellbook (MPL 2.0)
+LibreOffice dictionaries: en_US (SCOWL), de_DE_frami (GPL 3.0), nl_NL (OpenTaal, BSD)
+Word model (model.ttlm, CC BY-SA 4.0) from wordfreq https://github.com/rspeer/wordfreq
+and Universal Dependencies English EWT, German GSD, Dutch Alpino and LassySmall
+https://universaldependencies.org/

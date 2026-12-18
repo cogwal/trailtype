@@ -1,0 +1,65 @@
+# Original synthetic cases. One intended slip per row, including word boundaries.
+# English
+Could you check the adress before we leave?	Could you check the address before we leave?
+I'm almost finisehd with the first draft.	I'm almost finished with the first draft.
+The bus was alreayd outside when I got there.	The bus was already outside when I got there.
+Are we still meeting tommorow at the usual place?	Are we still meeting tomorrow at the usual place?
+I'll be bakc in ten minutes.	I'll be back in ten minutes.
+Please take the secind exit at the roundabout.	Please take the second exit at the roundabout.
+I can brin g the keys with me.	I can bring the keys with me.
+Do you have amoment to talk?	Do you have a moment to talk?
+We should leave befo reit gets dark.	We should leave before it gets dark.
+How long wil lit take to get there?	How long will it take to get there?
+Where ar the spare towels?	Where are the spare towels?
+I don;t think we need another copy.	I don't think we need another copy.
+That's the best suggesstion so far!	That's the best suggestion so far!
+Have you seen the new schedul?	Have you seen the new schedule?
+I left my coat in the restaurat	I left my coat in the restaurant
+I'll put a reminder in my calnedar.	I'll put a reminder in my calendar.
+# German
+Kannst du bitte das Fesnter zumachen?	Kannst du bitte das Fenster zumachen?
+Ich brauche noch ein paar Minutne für die Rechnung.	Ich brauche noch ein paar Minuten für die Rechnung.
+Die Besprechng ist erst um zehn.	Die Besprechung ist erst um zehn.
+Das war wirkich eine gute Idee.	Das war wirklich eine gute Idee.
+Hast du die Schlussel schon gefunden?	Hast du die Schlüssel schon gefunden?
+Mach dir bitte keine Sorgem um mich.	Mach dir bitte keine Sorgen um mich.
+Wir wollten eigent lich zu Hause bleiben.	Wir wollten eigentlich zu Hause bleiben.
+Ich habe keineZeit für einen Umweg.	Ich habe keine Zeit für einen Umweg.
+Wir können nac hdem Essen noch spazieren gehen.	Wir können nach dem Essen noch spazieren gehen.
+Das passt mi rheute leider nicht.	Das passt mir heute leider nicht.
+Wann isr der nächste Zug nach Köln?	Wann ist der nächste Zug nach Köln?
+Ich weißs noch nicht, ob ich komme.	Ich weiß noch nicht, ob ich komme.
+Die Bäckkerei hat heute länger auf.	Die Bäckerei hat heute länger auf.
+Wir haben uns gestern im Park getrofen.	Wir haben uns gestern im Park getroffen.
+Vielen Dank für die schnelle Rückmeldng!	Vielen Dank für die schnelle Rückmeldung!
+Ich muss nur noch die Fahrkarten bezhalen	Ich muss nur noch die Fahrkarten bezahlen
+# Dutch
+Ik heb de afspra ak in mijn agenda gezet.	Ik heb de afspraak in mijn agenda gezet.
+Kun je de deurr even openhouden?	Kun je de deur even openhouden?
+We zien elkaar morgne op kantoor.	We zien elkaar morgen op kantoor.
+Ik dacht dat je al onderwg was.	Ik dacht dat je al onderweg was.
+De nieuwe sleutles liggen op tafel.	De nieuwe sleutels liggen op tafel.
+Wil je nog een kopje koffir of thee?	Wil je nog een kopje koffie of thee?
+Dat is een gewel dig idee!	Dat is een geweldig idee!
+Heb je nogtijd voor een wandeling?	Heb je nog tijd voor een wandeling?
+Zullen we na arhet strand gaan?	Zullen we naar het strand gaan?
+Ik kom z ometeen naar beneden.	Ik kom zo meteen naar beneden.
+Hoe laat gaam we naar huis?	Hoe laat gaan we naar huis?
+We hebben vandaagg geen haast.	We hebben vandaag geen haast.
+Ik ben benieuwed wat je ervan vindt.	Ik ben benieuwd wat je ervan vindt.
+Bedankt voor de uitnodigng!	Bedankt voor de uitnodiging!
+Waar is de afstandsbedienng?	Waar is de afstandsbediening?
+Mijn telefoon ligt nog in de keukne	Mijn telefoon ligt nog in de keuken
+# Mixed language, adjacent punctuation and identifiers
+Can you send the attachement vandaag nog?	Can you send the attachment vandaag nog?
+We should finsh this before Feierabend.	We should finish this before Feierabend.
+The sign says “Ausgang”, so let's folow that arrow.	The sign says “Ausgang”, so let's follow that arrow.
+I'll call you afterlunch als dat lukt.	I'll call you after lunch als dat lukt.
+Ich habe das Passwrot für den neuen Account vergessen.	Ich habe das Passwort für den neuen Account vergessen.
+Kannst du den Link bitte no chmal schicken?	Kannst du den Link bitte noch mal schicken?
+Der Build ist fehlgeschalgen, can you take a look?	Der Build ist fehlgeschlagen, can you take a look?
+Ich teste die API morngen früh.	Ich teste die API morgen früh.
+Ik wil de pull request nog even bekjiken.	Ik wil de pull request nog even bekijken.
+De meeting begitn over een kwartier.	De meeting begint over een kwartier.
+Ik ben er bijan, see you in a minute!	Ik ben er bijna, see you in a minute!
+Open de map src en zoek naar het bestnad main.rs.	Open de map src en zoek naar het bestand main.rs.

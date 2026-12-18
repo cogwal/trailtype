@@ -1,0 +1,17 @@
+run	set	recall_pct	errors	right	wrong	false	last_restored	last_errors	return_p95_us	return_max_us	return_decodes	return_tokens	return_llm_us	timeouts	dropped
+Bbase953	chat-short-dev	70.7	41	29	0	0	7	15	70980	73596	NA	NA	NA	0	0
+Bbase953	chat-short-holdout	75.8	33	25	0	0	7	13	68408	79160	NA	NA	NA	0	0
+Bbase953	en	87.6	170	145	5	0	5	9	62752	70718	NA	NA	NA	0	0
+Bbase953	holdout-typos	68.7	67	40	1	0	1	10	40971	77099	NA	NA	NA	0	0
+Bbase953	real-slips	85.7	7	5	0	0	0	1	164	164	NA	NA	NA	0	0
+Bbase953	holdout-clean	n/a	0	0	0	1	0	0	21225	60806	NA	NA	NA	0	0
+Bbase953	bigclean	n/a	0	0	0	23	0	0	557	103439	NA	NA	NA	1	0
+Bbase953	t	50.0	4	2	0	0	0	1	54782	54782	NA	NA	NA	0	0
+Bfinal9ca	chat-short-dev	75.6	41	31	0	0	9	15	49307	69975	34	138	622737	0	0
+Bfinal9ca	chat-short-holdout	84.8	33	28	0	0	10	13	41896	69720	30	142	562844	0	0
+Bfinal9ca	en	88.8	170	147	5	0	7	9	42671	61466	19	188	392117	0	0
+Bfinal9ca	holdout-typos	74.6	67	44	1	0	5	10	39875	72345	20	65	364810	0	0
+Bfinal9ca	real-slips	85.7	7	5	0	0	0	1	182	182	0	0	0	0	0
+Bfinal9ca	holdout-clean	n/a	0	0	0	1	0	0	18855	49677	11	32	197173	0	0
+Bfinal9ca	bigclean	n/a	0	0	0	21	0	0	233	84985	121	294	2327304	0	0
+Bfinal9ca	t	50.0	4	2	0	0	0	1	53792	53792	3	5	52992	0	0

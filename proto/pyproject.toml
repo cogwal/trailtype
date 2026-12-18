@@ -1,0 +1,17 @@
+[project]
+name = "trailtype-proto"
+version = "0.1.0"
+description = "Trailtype decoder prototype and evaluation harness"
+requires-python = ">=3.11"
+dependencies = ["wordfreq>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+dicts = ["spylls>=0.1.7"]
+llm = ["llama-cpp-python>=0.3", "numpy"]
+
+[tool.setuptools]
+packages = ["trailtype"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

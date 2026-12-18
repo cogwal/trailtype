@@ -1,0 +1,12 @@
+run	mode	replay	errors	clean	precision_pct	recall_pct	false_per_1k	right	wrong	false	fixes	restored	secs	median_ms	p95_ms	flush_median_ms	flush_p95_ms	peak_rss_mib	budget_ms	timeouts	dropped	files
+all	full	protocol	429	2467	97.3	69.9	0.00	285	8	0	295	77/168	36.4	66.37	186.31	0.07	124.25	2172				eval/fresh-typing/en.tsv eval/fresh-typing/nl.tsv eval/fresh-typing/de.tsv eval/fresh-typing/mixed.tsv eval/fresh-typing/burst.tsv
+baseline-clean	full	protocol	0	2929	NA	NA	0.00	0	0	0	0	0/0	11.6	298.94	468.78	0.02	0.29	2332				bench/fresh-typing/controls.tsv
+baseline	full	protocol	429	2467	95.3	69.5	0.00	283	14	0	300	74/168	73.6	124.01	387.58	0.07	145.42	2335				eval/fresh-typing/en.tsv eval/fresh-typing/nl.tsv eval/fresh-typing/de.tsv eval/fresh-typing/mixed.tsv eval/fresh-typing/burst.tsv
+budget	full	protocol	429	2467	97.5	68.3	0.00	278	7	0	287	73/168	37.2	66.94	191.42	0.07	129.4	2274	110	10	9	eval/fresh-typing/en.tsv eval/fresh-typing/nl.tsv eval/fresh-typing/de.tsv eval/fresh-typing/mixed.tsv eval/fresh-typing/burst.tsv
+burst	full	protocol	124	569	97.6	73.4	0.00	83	2	0	87	7/24	9.7	66.81	177.28	0.08	65.96	2271				eval/fresh-typing/burst.tsv
+clean	full	protocol	0	2929	NA	NA	0.00	0	0	0	0	0/0	3.9	74.22	184.82	0.02	0.29	2271				bench/fresh-typing/controls.tsv
+de	full	protocol	52	269	96.6	57.7	0.00	28	1	0	29	8/24	3.6	74.24	170.45	0.68	165.75	2271				eval/fresh-typing/de.tsv
+en	full	protocol	170	1127	96.9	76.5	0.00	126	4	0	130	45/80	13.0	48.42	171.28	0.06	104.33	2270				eval/fresh-typing/en.tsv
+mixed	full	protocol	36	200	100.0	61.1	0.00	21	0	0	21	6/16	5.9	77.45	342.07	0.46	47.14	2280				eval/fresh-typing/mixed.tsv
+nl	full	protocol	47	302	96.6	59.6	0.00	28	1	0	29	11/24	4.8	90.07	206.42	0.07	111.38	2274				eval/fresh-typing/nl.tsv
+repeat	full	protocol	429	2467	97.3	69.9	0.00	285	8	0	295	77/168	36.8	66.84	182.21	0.07	128.4	2284				eval/fresh-typing/en.tsv eval/fresh-typing/nl.tsv eval/fresh-typing/de.tsv eval/fresh-typing/mixed.tsv eval/fresh-typing/burst.tsv
